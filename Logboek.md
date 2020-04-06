@@ -1,6 +1,6 @@
 # &#128467; Logboek
 
-# Week 1 - Hello Server
+# 📤 Week 1 - Hello Server
 Goal: Build and deploy a unique barebone real-time app
 
 > After all you learned so far, you now will learn how to build real-time applications, and rule the world!
@@ -117,7 +117,7 @@ Resources:* [now], [heroku], [digitalocean].
 ## Zondag
 - [ ] todo
 
-# Week 2 - Sharing is caring
+# 👯 Week 2 - Sharing is caring
 Goal: Store, manipulate and share data between server-client
 
 > Last week you built a basic socket web app. The purpose was to learn about real-time communication using websockets. This week you’re going to take it to the next level and build a **meaningful** webapp that consumes an external source. you will learn how to store and serve data from an external source to your own clients. We'll work on this app for the last two weeks of the course.
@@ -175,7 +175,7 @@ Now that you have a one way trip (external source -> your server -> frontend) se
 
 </details>
 
-# Week 3 - Let’s take this show on the road
+# 🛣️ Week 3 - Let’s take this show on the road
 Goal: Handle data sharing and multi-user support
 
 > The first week you built a basic socket web app. The purpose was to learn about real-time communication using websockets. This week you’re going to take it to the next level and build a meaningful webapp that consumes an external source. you will learn how to store and serve data from an external source to your own clients. We'll work on this app for the last two weeks of the course.
