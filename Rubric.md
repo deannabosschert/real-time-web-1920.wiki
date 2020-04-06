@@ -8,19 +8,19 @@
 
 <!-- toc -->
 ## Criteria
-- [〽️ Project](#---project)
+- ### [〽️ Project](#---project)
     + [Deployment](#deployment)
     + [Documentatie](#documentatie)
--  ### [〽️ Complexiteit](#---complexiteit)
+- ### [〽️ Complexiteit](#---complexiteit)
     + [Real-time functionaliteit](#real-time-functionaliteit)
     + [Features](#features)
--  ### [〽️ Client-server interactie](#---client-server-interactie)
+- ### [〽️ Client-server interactie](#---client-server-interactie)
     + [Interactie](#interactie)
     + [API](#api)
--  ### [〽️ Data management](#---data-management)
+- ### [〽️ Data management](#---data-management)
     + [Datamodel](#datamodel)
     + [Gevorderd datamodel](#gevorderd-datamodel)
--  ### [〽️ Multi-user support](#---multi-user-support)
+- ### [〽️ Multi-user support](#---multi-user-support)
     + [Multiple clients](#multiple-clients)
     + [Security](#security)
 
