@@ -7,9 +7,8 @@
 * [Procesverslag](https://github.com/deannabosschert/real-time-web-1920/wiki/Logboek)
 
 ## &#9881;&#128221; Documentatie
-* [Tech](https://github.com/deannabosschert/real-time-web-1920/wiki/tech)
+* [&#128451; Tech(stack)](https://github.com/deannabosschert/real-time-web-1920/wiki/tech)
 * [Aantekeningen colleges](https://github.com/deannabosschert/real-time-web-1920/wiki/Aantekeningen-colleges)
-* [&#128451; Techstack](https://github.com/deannabosschert/real-time-web-1920/wiki/techstack)
 
 ## &#128200; Evaluatie
 * [Rubric](https://github.com/deannabosschert/real-time-web-1920/wiki/Rubric)
