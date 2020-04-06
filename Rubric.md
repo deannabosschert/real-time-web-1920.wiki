@@ -8,7 +8,7 @@
 
 <!-- toc -->
 ## Criteria
--  ### [〽️ Project](#---project)
+- [〽️ Project](#---project)
     + [Deployment](#deployment)
     + [Documentatie](#documentatie)
 -  ### [〽️ Complexiteit](#---complexiteit)
