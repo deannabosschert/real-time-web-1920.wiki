@@ -11,7 +11,7 @@
 
 ## &#9881;&#128221; Documentatie
 * [Aantekeningen colleges](https://github.com/deannabosschert/real-time-web-1920/wiki/Aantekeningen-colleges)
-* * [College 1](https://github.com/deannabosschert/real-time-web-1920/wiki/aantekeningen#college1)
+* * [College 1](https://github.com/deannabosschert/real-time-web-1920/wiki/Aantekeningen-colleges#college-1)
 
 
 ## &#128200; Evaluatie
