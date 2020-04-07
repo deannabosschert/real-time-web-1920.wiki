@@ -116,4 +116,8 @@ _Holistic documentation_
 * [Hardcore vanilla](http://vanilla-js.com)
 
 # College 2 
-## Live code session
+## Live code session by [Guido Bouman](https://github.com/guidobouman)
+> A small demo to demonstate sockets beyond the basic demo.
+
+### [Chat demo](https://github.com/guidobouman/rtw-chat)- link to repo
+![screenshot of chat example in live coding session by guido](https://github.com/deannabosschert/real-time-web-1920/blob/master/src/img/documentation/screenshot-rtw-chat-guido.png)
