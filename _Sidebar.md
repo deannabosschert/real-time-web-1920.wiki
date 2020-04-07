@@ -9,7 +9,7 @@
 ## 🔍&#128221;  Research
 * [&#128451; Tech(stack)](https://github.com/deannabosschert/real-time-web-1920/wiki/tech)
 
-## &#9881;&#128221; Documentatie
+## &#9881;🗒️Documentation
 * [Aantekeningen colleges](https://github.com/deannabosschert/real-time-web-1920/wiki/Aantekeningen-colleges)
 * * [College 1](https://github.com/deannabosschert/real-time-web-1920/wiki/Aantekeningen-colleges#college-1)
 
