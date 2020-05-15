@@ -1,5 +1,5 @@
 # [Rubric](https://docs.google.com/spreadsheets/d/e/2PACX-1vSd1I4ma8R5mtVMyrbp6PA2qEInWiOialK9Fr2orD3afUBqOyvTg_JaQZ6-P4YGURI-eA7PoHT8TRge/pubhtml) 
-![screenshot of rubric](https://github.com/deannabosschert/real-time-web-1920/blob/master/src/img/documentation/rubric.png)
+![screenshot of rubric](https://github.com/deannabosschert/real-time-web-1920/blob/master/public/img/documentation/rubric.png)
 
 
 
